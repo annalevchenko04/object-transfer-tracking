@@ -437,22 +437,8 @@ elif page == "New analysis":
         )
 
     object_classes = {
-        "Backpack": 24,
-        "Umbrella": 25,
-        "Handbag": 26,
-        "Sports ball": 32,
         "Bottle": 39,
-        "Cup": 41,
-        "Bowl": 45,
-        "Banana": 46,
-        "Apple": 47,
-        "Laptop": 63,
-        "Mouse": 64,
-        "Remote": 65,
-        "Cell phone": 67,
-        "Book": 73,
-        "Scissors": 76,
-        "Teddy bear": 77
+        "Book": 73
     }
 
     selected_classes = st.multiselect(
@@ -460,9 +446,6 @@ elif page == "New analysis":
         options=list(object_classes.keys()),
         default=[
             "Bottle",
-            "Cup",
-            "Sports ball",
-            "Cell phone",
             "Book"
         ]
     )
