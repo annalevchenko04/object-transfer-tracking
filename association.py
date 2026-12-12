@@ -15,7 +15,7 @@ def point_to_box_distance(point, box):
 def estimate_holder(
     object_box,
     people,
-    max_distance=0.15,
+    max_distance=0.35,
     ambiguity_margin=0.025
 ):
     candidates = []

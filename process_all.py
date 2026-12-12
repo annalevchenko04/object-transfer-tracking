@@ -21,42 +21,28 @@ BASE_DIR = Path(__file__).resolve().parent
 VIDEO_DIR = BASE_DIR / "data" / "videos"
 OUTPUT_DIR = BASE_DIR / "output"
 
-DETECTION_MODEL = "yolo11n.pt"
+DETECTION_MODEL = "yolo11m.pt"
 POSE_MODEL = "yolo11n-pose.pt"
 
 TRACKER = str(BASE_DIR / "custom_bytetrack.yaml")
 
 TARGET_CLASSES = [
     0,       # person
-    24,      # backpack
-    25,      # umbrella
-    26,      # handbag
-    32,      # sports ball
     39,      # bottle
-    41,      # cup
-    45,      # bowl
-    46,      # banana
-    47,      # apple
-    63,      # laptop
-    64,      # mouse
-    65,      # remote
-    67,      # cell phone
     73,      # book
-    76,      # scissors
-    77       # teddy bear
 ]
 
-DETECTION_CONFIDENCE = 0.05
-DETECTION_IMAGE_SIZE = 640
+DETECTION_CONFIDENCE = 0.4
+DETECTION_IMAGE_SIZE = 1080
 
 POSE_CONFIDENCE = 0.25
 WRIST_CONFIDENCE = 0.35
 
-MAX_DISTANCE = 0.20
+MAX_DISTANCE = 0.35
 AMBIGUITY_MARGIN = 0.025
 
-CONFIRMATION_SECONDS = 0.20
-MAX_GAP_SECONDS = 2.0
+CONFIRMATION_SECONDS = 0.05
+MAX_GAP_SECONDS = 4.0
 
 
 # ==========================================

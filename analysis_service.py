@@ -29,7 +29,7 @@ ALLOWED_EXTENSIONS = {
 
 def analyze_uploaded_video(
     uploaded_file,
-    model_name="yolo11n.pt",
+    model_name="yolo11m.pt",
     confidence=0.15,
     target_classes=None,
     progress_callback=None,
