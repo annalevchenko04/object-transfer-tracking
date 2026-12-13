@@ -17,6 +17,11 @@ from repository import (
     get_dashboard_stats
 )
 
+from object_vocabulary import (
+    COCO_OBJECT_CLASSES,
+    WORLD_CLASSES,
+    WORLD_MODEL
+)
 
 # =========================================
 # APPLICATION CONFIGURATION
@@ -417,7 +422,8 @@ elif page == "New analysis":
             [
                 "yolo11n.pt",
                 "yolo11s.pt",
-                "yolo11m.pt"
+                "yolo11m.pt",
+                WORLD_MODEL
             ],
             help=(
                 "Nano is faster. Small and Medium "
@@ -436,24 +442,35 @@ elif page == "New analysis":
             step=0.05
         )
 
-    object_classes = {
-        "Bottle": 39,
-        "Book": 73
-    }
+
+    if model_name == WORLD_MODEL:
+
+        object_classes = {
+            name: index
+            for index, name in enumerate(WORLD_CLASSES)
+            if index != 0
+        }
+
+        default_classes = ["bottle", "book"]
+
+    else:
+
+        object_classes = COCO_OBJECT_CLASSES
+
+        default_classes = ["Bottle", "Book"]
+
 
     selected_classes = st.multiselect(
         "Objects to detect",
         options=list(object_classes.keys()),
-        default=[
-            "Bottle",
-            "Book"
-        ]
+        default=default_classes
     )
 
     target_classes = [0] + [
         object_classes[name]
         for name in selected_classes
     ]
+
 
     st.info(
         "People are always detected automatically."

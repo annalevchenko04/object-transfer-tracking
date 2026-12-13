@@ -6,7 +6,9 @@ import time
 
 import cv2
 import numpy as np
-from ultralytics import YOLO
+from ultralytics import YOLO, YOLOWorld
+
+from object_vocabulary import WORLD_CLASSES, WORLD_MODEL
 
 from association import estimate_holder
 from transfer_detector import TransferDetector
@@ -301,8 +303,21 @@ def process_video(
     video_output.mkdir(parents=True, exist_ok=True)
 
     # Reset tracking IDs for each video
-    detection_model = YOLO(
-    model_name or DETECTION_MODEL)
+    selected_model = model_name or DETECTION_MODEL
+
+    if "world" in selected_model.lower():
+
+        detection_model = YOLOWorld(selected_model)
+
+        detection_model.set_classes(WORLD_CLASSES)
+
+        print("Using YOLO-World custom vocabulary")
+
+    else:
+
+        detection_model = YOLO(selected_model)
+
+        print("Using standard YOLO model")
 
     transfer_detector = TransferDetector(
         confirmation_seconds=CONFIRMATION_SECONDS,
@@ -376,7 +391,11 @@ def process_video(
                 classes=(
                     target_classes
                     if target_classes is not None
-                    else TARGET_CLASSES
+                    else (
+                        [0, 1, 2]
+                        if "world" in selected_model.lower()
+                        else TARGET_CLASSES
+                    )
                 ),
                 conf=(
                     confidence

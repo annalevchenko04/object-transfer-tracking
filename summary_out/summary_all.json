@@ -1,0 +1,1544 @@
+{
+ "totals": {
+  "videos": 11,
+  "duration_s": 118.32,
+  "frames": 3956,
+  "processing_s": 1807.68,
+  "object_tracks": 77,
+  "short_tracks": 37,
+  "acquisitions": 53,
+  "transfers": 9,
+  "releases": 0,
+  "start_state_acquisitions": 18,
+  "trajectory_observations": 2639,
+  "overall_fps": 2.19,
+  "models_seen": [
+   "yolo11m.pt @ conf 0.15",
+   "yolo11m.pt @ conf 0.25",
+   "yolo11n.pt @ conf 0.2",
+   "yolo11s.pt @ conf 0.15",
+   "yolo11s.pt @ conf 0.2",
+   "yolo11s.pt @ conf 0.25",
+   "yolov8s-worldv2.pt @ conf 0.2",
+   "yolov8s-worldv2.pt @ conf 0.25"
+  ]
+ },
+ "videos": [
+  {
+   "session_folder": "581dc30db0a9491d97a94b7e2a5e577d",
+   "video": "1_1ReZIMmD_8E_cut.mp4",
+   "model": "yolov8s-worldv2.pt",
+   "confidence": 0.2,
+   "target_classes": [
+    0,
+    1,
+    2,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21
+   ],
+   "frames": 910,
+   "duration_s": 36.4,
+   "processing_s": 398.38,
+   "fps": 2.28,
+   "person_tracks": 17,
+   "object_tracks": 0,
+   "object_classes": "",
+   "object_frame_coverage_pct": 0.0,
+   "acquisitions": 0,
+   "transfers": 0,
+   "releases": 0,
+   "meta_acq_transfers_releases": [
+    0,
+    0,
+    0
+   ],
+   "start_state_acquisitions": 0,
+   "non_start_acquisitions": 0,
+   "persons_in_events": [],
+   "trajectory_observations": 0,
+   "possession_pct": {
+    "held": 0.0,
+    "unheld": 0.0,
+    "ambiguous": 0.0,
+    "unknown": 0.0
+   },
+   "short_tracks_lt_0.3s": 0,
+   "track_classes": {},
+   "class_flip_track_ids": [],
+   "tracks_with_a_holder": 0,
+   "longest_tracks_s": [],
+   "duplicate_acquisition_suspects": [],
+   "events": [],
+   "saved_frames": [
+    "581dc30db0a9491d97a94b7e2a5e577d__mid_18.20s.jpg"
+   ]
+  },
+  {
+   "session_folder": "d5322a96a8de4fe89e2b45d1d9a73ca3",
+   "video": "2_ 1ReZIMmD_8E_cut.mp4",
+   "model": "yolov8s-worldv2.pt",
+   "confidence": 0.25,
+   "target_classes": [
+    0,
+    16
+   ],
+   "frames": 307,
+   "duration_s": 12.28,
+   "processing_s": 131.47,
+   "fps": 2.34,
+   "person_tracks": 8,
+   "object_tracks": 0,
+   "object_classes": "",
+   "object_frame_coverage_pct": 0.0,
+   "acquisitions": 0,
+   "transfers": 0,
+   "releases": 0,
+   "meta_acq_transfers_releases": [
+    0,
+    0,
+    0
+   ],
+   "start_state_acquisitions": 0,
+   "non_start_acquisitions": 0,
+   "persons_in_events": [],
+   "trajectory_observations": 0,
+   "possession_pct": {
+    "held": 0.0,
+    "unheld": 0.0,
+    "ambiguous": 0.0,
+    "unknown": 0.0
+   },
+   "short_tracks_lt_0.3s": 0,
+   "track_classes": {},
+   "class_flip_track_ids": [],
+   "tracks_with_a_holder": 0,
+   "longest_tracks_s": [],
+   "duplicate_acquisition_suspects": [],
+   "events": [],
+   "saved_frames": [
+    "d5322a96a8de4fe89e2b45d1d9a73ca3__mid_6.12s.jpg"
+   ]
+  },
+  {
+   "session_folder": "a9b50b4e817943629592eb61c3214acc",
+   "video": "3_1ReZIMmD_8E_cut.mp4",
+   "model": "yolov8s-worldv2.pt",
+   "confidence": 0.2,
+   "target_classes": [
+    0,
+    16,
+    1,
+    2,
+    6,
+    9,
+    17,
+    18,
+    21,
+    20,
+    8
+   ],
+   "frames": 765,
+   "duration_s": 30.6,
+   "processing_s": 331.63,
+   "fps": 2.31,
+   "person_tracks": 95,
+   "object_tracks": 11,
+   "object_classes": "book, bottle",
+   "object_frame_coverage_pct": 22.61,
+   "acquisitions": 5,
+   "transfers": 1,
+   "releases": 0,
+   "meta_acq_transfers_releases": [
+    5,
+    1,
+    0
+   ],
+   "start_state_acquisitions": 0,
+   "non_start_acquisitions": 5,
+   "persons_in_events": [
+    2,
+    51,
+    70
+   ],
+   "trajectory_observations": 173,
+   "possession_pct": {
+    "held": 46.2,
+    "unheld": 2.3,
+    "ambiguous": 50.9,
+    "unknown": 0.6
+   },
+   "short_tracks_lt_0.3s": 4,
+   "track_classes": {
+    "bottle": 5,
+    "book": 6
+   },
+   "class_flip_track_ids": [],
+   "tracks_with_a_holder": 5,
+   "longest_tracks_s": [
+    [
+     "197",
+     2.88
+    ],
+    [
+     "137",
+     2.2
+    ],
+    [
+     "82",
+     2.12
+    ],
+    [
+     "230",
+     0.6
+    ],
+    [
+     "179",
+     0.56
+    ]
+   ],
+   "duplicate_acquisition_suspects": [],
+   "events": [
+    {
+     "object_id": 82,
+     "class": "book",
+     "type": "acquisition",
+     "from": null,
+     "to": 2,
+     "t": 13.96,
+     "confirmed": 14.04,
+     "start_state": false
+    },
+    {
+     "object_id": 82,
+     "class": "book",
+     "type": "transfer",
+     "from": 2,
+     "to": 70,
+     "t": 15.28,
+     "confirmed": 15.36,
+     "start_state": false
+    },
+    {
+     "object_id": 115,
+     "class": "book",
+     "type": "acquisition",
+     "from": null,
+     "to": 70,
+     "t": 17.56,
+     "confirmed": 17.64,
+     "start_state": false
+    },
+    {
+     "object_id": 137,
+     "class": "book",
+     "type": "acquisition",
+     "from": null,
+     "to": 70,
+     "t": 19.68,
+     "confirmed": 19.76,
+     "start_state": false
+    },
+    {
+     "object_id": 179,
+     "class": "book",
+     "type": "acquisition",
+     "from": null,
+     "to": 70,
+     "t": 23.16,
+     "confirmed": 23.24,
+     "start_state": false
+    },
+    {
+     "object_id": 230,
+     "class": "bottle",
+     "type": "acquisition",
+     "from": null,
+     "to": 51,
+     "t": 27.32,
+     "confirmed": 27.4,
+     "start_state": false
+    }
+   ],
+   "saved_frames": [
+    "a9b50b4e817943629592eb61c3214acc__mid_15.28s.jpg",
+    "a9b50b4e817943629592eb61c3214acc__transfer_obj82_before_14.98s.jpg",
+    "a9b50b4e817943629592eb61c3214acc__transfer_obj82_after_15.56s.jpg"
+   ]
+  },
+  {
+   "session_folder": "bc2a0a0f748b4dc7aa1358120626236d",
+   "video": "DJI_20261116112400_0211_D.MP4",
+   "model": "yolo11s.pt",
+   "confidence": 0.15,
+   "target_classes": [
+    0,
+    39
+   ],
+   "frames": 306,
+   "duration_s": 5.11,
+   "processing_s": 115.56,
+   "fps": 2.65,
+   "person_tracks": 2,
+   "object_tracks": 1,
+   "object_classes": "bottle",
+   "object_frame_coverage_pct": 23.2,
+   "acquisitions": 1,
+   "transfers": 0,
+   "releases": 0,
+   "meta_acq_transfers_releases": [
+    1,
+    0,
+    0
+   ],
+   "start_state_acquisitions": 1,
+   "non_start_acquisitions": 0,
+   "persons_in_events": [
+    2
+   ],
+   "trajectory_observations": 71,
+   "possession_pct": {
+    "held": 100.0,
+    "unheld": 0.0,
+    "ambiguous": 0.0,
+    "unknown": 0.0
+   },
+   "short_tracks_lt_0.3s": 0,
+   "track_classes": {
+    "bottle": 1
+   },
+   "class_flip_track_ids": [],
+   "tracks_with_a_holder": 1,
+   "longest_tracks_s": [
+    [
+     "3",
+     1.318
+    ]
+   ],
+   "duplicate_acquisition_suspects": [],
+   "events": [
+    {
+     "object_id": 3,
+     "class": "bottle",
+     "type": "acquisition",
+     "from": null,
+     "to": 2,
+     "t": 0.0,
+     "confirmed": 0.05,
+     "start_state": true
+    }
+   ],
+   "saved_frames": [
+    "bc2a0a0f748b4dc7aa1358120626236d__mid_2.55s.jpg"
+   ]
+  },
+  {
+   "session_folder": "f030b6b8459e4425acbacbbb93490f63",
+   "video": "DJI_20261116112415_0212_D.MP4",
+   "model": "yolov8s-worldv2.pt",
+   "confidence": 0.25,
+   "target_classes": [
+    0,
+    1,
+    2,
+    6,
+    4,
+    18,
+    21
+   ],
+   "frames": 365,
+   "duration_s": 6.09,
+   "processing_s": 189.57,
+   "fps": 1.93,
+   "person_tracks": 3,
+   "object_tracks": 20,
+   "object_classes": "bottle, cup, handbag",
+   "object_frame_coverage_pct": 55.62,
+   "acquisitions": 10,
+   "transfers": 0,
+   "releases": 0,
+   "meta_acq_transfers_releases": [
+    10,
+    0,
+    0
+   ],
+   "start_state_acquisitions": 2,
+   "non_start_acquisitions": 8,
+   "persons_in_events": [
+    1,
+    2
+   ],
+   "trajectory_observations": 343,
+   "possession_pct": {
+    "held": 53.1,
+    "unheld": 32.9,
+    "ambiguous": 0.0,
+    "unknown": 14.0
+   },
+   "short_tracks_lt_0.3s": 15,
+   "track_classes": {
+    "bottle": 13,
+    "cup": 5,
+    "handbag": 2
+   },
+   "class_flip_track_ids": [
+    "35",
+    "36",
+    "37"
+   ],
+   "tracks_with_a_holder": 10,
+   "longest_tracks_s": [
+    [
+     "18",
+     1.735
+    ],
+    [
+     "3",
+     1.101
+    ],
+    [
+     "5",
+     0.734
+    ],
+    [
+     "6",
+     0.651
+    ],
+    [
+     "37",
+     0.317
+    ]
+   ],
+   "duplicate_acquisition_suspects": [
+    [
+     23,
+     26,
+     2,
+     2.352,
+     2.486
+    ],
+    [
+     31,
+     33,
+     2,
+     2.986,
+     3.27
+    ],
+    [
+     37,
+     39,
+     1,
+     4.137,
+     4.288
+    ]
+   ],
+   "events": [
+    {
+     "object_id": 3,
+     "class": "bottle",
+     "type": "acquisition",
+     "from": null,
+     "to": 1,
+     "t": 0.0,
+     "confirmed": 0.05,
+     "start_state": true
+    },
+    {
+     "object_id": 5,
+     "class": "bottle",
+     "type": "acquisition",
+     "from": null,
+     "to": 2,
+     "t": 0.25,
+     "confirmed": 0.3,
+     "start_state": true
+    },
+    {
+     "object_id": 16,
+     "class": "bottle",
+     "type": "acquisition",
+     "from": null,
+     "to": 1,
+     "t": 2.152,
+     "confirmed": 2.202,
+     "start_state": false
+    },
+    {
+     "object_id": 23,
+     "class": "bottle",
+     "type": "acquisition",
+     "from": null,
+     "to": 2,
+     "t": 2.352,
+     "confirmed": 2.402,
+     "start_state": false
+    },
+    {
+     "object_id": 26,
+     "class": "bottle",
+     "type": "acquisition",
+     "from": null,
+     "to": 2,
+     "t": 2.486,
+     "confirmed": 2.536,
+     "start_state": false
+    },
+    {
+     "object_id": 29,
+     "class": "bottle",
+     "type": "acquisition",
+     "from": null,
+     "to": 1,
+     "t": 2.636,
+     "confirmed": 2.686,
+     "start_state": false
+    },
+    {
+     "object_id": 31,
+     "class": "bottle",
+     "type": "acquisition",
+     "from": null,
+     "to": 2,
+     "t": 2.986,
+     "confirmed": 3.036,
+     "start_state": false
+    },
+    {
+     "object_id": 33,
+     "class": "bottle",
+     "type": "acquisition",
+     "from": null,
+     "to": 2,
+     "t": 3.27,
+     "confirmed": 3.32,
+     "start_state": false
+    },
+    {
+     "object_id": 37,
+     "class": "bottle",
+     "type": "acquisition",
+     "from": null,
+     "to": 1,
+     "t": 4.137,
+     "confirmed": 4.188,
+     "start_state": false
+    },
+    {
+     "object_id": 39,
+     "class": "bottle",
+     "type": "acquisition",
+     "from": null,
+     "to": 1,
+     "t": 4.288,
+     "confirmed": 4.338,
+     "start_state": false
+    }
+   ],
+   "saved_frames": [
+    "f030b6b8459e4425acbacbbb93490f63__mid_3.04s.jpg"
+   ]
+  },
+  {
+   "session_folder": "90cab1a58edc43ff8c52815d366d2eab",
+   "video": "DJI_20261116112453_0213_D.MP4",
+   "model": "yolov8s-worldv2.pt",
+   "confidence": 0.25,
+   "target_classes": [
+    0,
+    1,
+    2,
+    6,
+    4,
+    18,
+    21
+   ],
+   "frames": 390,
+   "duration_s": 6.51,
+   "processing_s": 188.49,
+   "fps": 2.07,
+   "person_tracks": 4,
+   "object_tracks": 12,
+   "object_classes": "book, bottle, cup, handbag",
+   "object_frame_coverage_pct": 75.9,
+   "acquisitions": 8,
+   "transfers": 3,
+   "releases": 0,
+   "meta_acq_transfers_releases": [
+    8,
+    3,
+    0
+   ],
+   "start_state_acquisitions": 4,
+   "non_start_acquisitions": 4,
+   "persons_in_events": [
+    1,
+    5,
+    9
+   ],
+   "trajectory_observations": 628,
+   "possession_pct": {
+    "held": 61.3,
+    "unheld": 27.9,
+    "ambiguous": 9.6,
+    "unknown": 1.3
+   },
+   "short_tracks_lt_0.3s": 5,
+   "track_classes": {
+    "bottle": 8,
+    "cup": 2,
+    "book": 1,
+    "handbag": 1
+   },
+   "class_flip_track_ids": [
+    "11",
+    "15",
+    "2",
+    "3"
+   ],
+   "tracks_with_a_holder": 8,
+   "longest_tracks_s": [
+    [
+     "4",
+     5.189
+    ],
+    [
+     "10",
+     3.403
+    ],
+    [
+     "13",
+     0.901
+    ],
+    [
+     "19",
+     0.634
+    ],
+    [
+     "2",
+     0.601
+    ]
+   ],
+   "duplicate_acquisition_suspects": [
+    [
+     15,
+     18,
+     1,
+     2.002,
+     2.369
+    ],
+    [
+     18,
+     19,
+     1,
+     2.369,
+     2.836
+    ]
+   ],
+   "events": [
+    {
+     "object_id": 2,
+     "class": "bottle",
+     "type": "acquisition",
+     "from": null,
+     "to": 5,
+     "t": 0.0,
+     "confirmed": 0.05,
+     "start_state": true
+    },
+    {
+     "object_id": 3,
+     "class": "cup",
+     "type": "acquisition",
+     "from": null,
+     "to": 5,
+     "t": 0.0,
+     "confirmed": 0.05,
+     "start_state": true
+    },
+    {
+     "object_id": 2,
+     "class": "cup",
+     "type": "transfer",
+     "from": 5,
+     "to": 9,
+     "t": 0.501,
+     "confirmed": 0.551,
+     "start_state": false
+    },
+    {
+     "object_id": 4,
+     "class": "book",
+     "type": "acquisition",
+     "from": null,
+     "to": 9,
+     "t": 0.501,
+     "confirmed": 0.551,
+     "start_state": true
+    },
+    {
+     "object_id": 11,
+     "class": "bottle",
+     "type": "acquisition",
+     "from": null,
+     "to": 9,
+     "t": 0.501,
+     "confirmed": 0.551,
+     "start_state": true
+    },
+    {
+     "object_id": 4,
+     "class": "book",
+     "type": "transfer",
+     "from": 9,
+     "to": 5,
+     "t": 0.751,
+     "confirmed": 0.801,
+     "start_state": false
+    },
+    {
+     "object_id": 13,
+     "class": "bottle",
+     "type": "acquisition",
+     "from": null,
+     "to": 5,
+     "t": 1.084,
+     "confirmed": 1.134,
+     "start_state": false
+    },
+    {
+     "object_id": 15,
+     "class": "bottle",
+     "type": "acquisition",
+     "from": null,
+     "to": 1,
+     "t": 2.002,
+     "confirmed": 2.052,
+     "start_state": false
+    },
+    {
+     "object_id": 18,
+     "class": "bottle",
+     "type": "acquisition",
+     "from": null,
+     "to": 1,
+     "t": 2.369,
+     "confirmed": 2.419,
+     "start_state": false
+    },
+    {
+     "object_id": 4,
+     "class": "book",
+     "type": "transfer",
+     "from": 5,
+     "to": 1,
+     "t": 2.502,
+     "confirmed": 2.553,
+     "start_state": false
+    },
+    {
+     "object_id": 19,
+     "class": "bottle",
+     "type": "acquisition",
+     "from": null,
+     "to": 1,
+     "t": 2.836,
+     "confirmed": 2.886,
+     "start_state": false
+    }
+   ],
+   "saved_frames": [
+    "90cab1a58edc43ff8c52815d366d2eab__mid_3.25s.jpg",
+    "90cab1a58edc43ff8c52815d366d2eab__transfer_obj2_before_0.20s.jpg",
+    "90cab1a58edc43ff8c52815d366d2eab__transfer_obj2_after_0.75s.jpg",
+    "90cab1a58edc43ff8c52815d366d2eab__transfer_obj4_before_0.45s.jpg",
+    "90cab1a58edc43ff8c52815d366d2eab__transfer_obj4_after_1.00s.jpg",
+    "90cab1a58edc43ff8c52815d366d2eab__transfer_obj4_before_2.20s.jpg",
+    "90cab1a58edc43ff8c52815d366d2eab__transfer_obj4_after_2.75s.jpg"
+   ]
+  },
+  {
+   "session_folder": "713251306c974ef099c994deaa2ff1ba",
+   "video": "DJI_20261116112629_0214_D.MP4",
+   "model": "yolo11s.pt",
+   "confidence": 0.2,
+   "target_classes": [
+    0,
+    39
+   ],
+   "frames": 277,
+   "duration_s": 4.62,
+   "processing_s": 118.89,
+   "fps": 2.33,
+   "person_tracks": 2,
+   "object_tracks": 6,
+   "object_classes": "bottle",
+   "object_frame_coverage_pct": 30.32,
+   "acquisitions": 3,
+   "transfers": 0,
+   "releases": 0,
+   "meta_acq_transfers_releases": [
+    3,
+    0,
+    0
+   ],
+   "start_state_acquisitions": 1,
+   "non_start_acquisitions": 2,
+   "persons_in_events": [
+    1,
+    2
+   ],
+   "trajectory_observations": 89,
+   "possession_pct": {
+    "held": 100.0,
+    "unheld": 0.0,
+    "ambiguous": 0.0,
+    "unknown": 0.0
+   },
+   "short_tracks_lt_0.3s": 4,
+   "track_classes": {
+    "bottle": 6
+   },
+   "class_flip_track_ids": [],
+   "tracks_with_a_holder": 3,
+   "longest_tracks_s": [
+    [
+     "3",
+     0.984
+    ],
+    [
+     "14",
+     0.384
+    ],
+    [
+     "6",
+     0.067
+    ],
+    [
+     "7",
+     0.016
+    ],
+    [
+     "11",
+     0.0
+    ]
+   ],
+   "duplicate_acquisition_suspects": [],
+   "events": [
+    {
+     "object_id": 3,
+     "class": "bottle",
+     "type": "acquisition",
+     "from": null,
+     "to": 1,
+     "t": 0.0,
+     "confirmed": 0.05,
+     "start_state": true
+    },
+    {
+     "object_id": 6,
+     "class": "bottle",
+     "type": "acquisition",
+     "from": null,
+     "to": 2,
+     "t": 0.901,
+     "confirmed": 0.951,
+     "start_state": false
+    },
+    {
+     "object_id": 14,
+     "class": "bottle",
+     "type": "acquisition",
+     "from": null,
+     "to": 1,
+     "t": 3.904,
+     "confirmed": 3.954,
+     "start_state": false
+    }
+   ],
+   "saved_frames": [
+    "713251306c974ef099c994deaa2ff1ba__mid_2.30s.jpg"
+   ]
+  },
+  {
+   "session_folder": "d51c6443643f491a856d5cba5a4a9f47",
+   "video": "DJI_20261116112659_0215_D.MP4",
+   "model": "yolo11m.pt",
+   "confidence": 0.25,
+   "target_classes": [
+    0,
+    39,
+    73
+   ],
+   "frames": 267,
+   "duration_s": 4.45,
+   "processing_s": 210.72,
+   "fps": 1.27,
+   "person_tracks": 2,
+   "object_tracks": 19,
+   "object_classes": "bottle",
+   "object_frame_coverage_pct": 100.0,
+   "acquisitions": 18,
+   "transfers": 2,
+   "releases": 0,
+   "meta_acq_transfers_releases": [
+    18,
+    2,
+    0
+   ],
+   "start_state_acquisitions": 7,
+   "non_start_acquisitions": 11,
+   "persons_in_events": [
+    1,
+    2
+   ],
+   "trajectory_observations": 985,
+   "possession_pct": {
+    "held": 92.0,
+    "unheld": 0.3,
+    "ambiguous": 0.8,
+    "unknown": 6.9
+   },
+   "short_tracks_lt_0.3s": 8,
+   "track_classes": {
+    "bottle": 19
+   },
+   "class_flip_track_ids": [],
+   "tracks_with_a_holder": 18,
+   "longest_tracks_s": [
+    [
+     "8",
+     4.305
+    ],
+    [
+     "15",
+     3.237
+    ],
+    [
+     "24",
+     2.202
+    ],
+    [
+     "27",
+     2.069
+    ],
+    [
+     "29",
+     1.018
+    ]
+   ],
+   "duplicate_acquisition_suspects": [
+    [
+     3,
+     4,
+     1,
+     0.0,
+     0.0
+    ],
+    [
+     4,
+     5,
+     1,
+     0.0,
+     0.0
+    ],
+    [
+     5,
+     6,
+     1,
+     0.0,
+     0.0
+    ],
+    [
+     7,
+     8,
+     2,
+     0.067,
+     0.267
+    ],
+    [
+     8,
+     11,
+     2,
+     0.267,
+     0.684
+    ],
+    [
+     11,
+     13,
+     2,
+     0.684,
+     1.034
+    ],
+    [
+     13,
+     15,
+     2,
+     1.034,
+     1.201
+    ],
+    [
+     16,
+     17,
+     1,
+     1.435,
+     1.451
+    ],
+    [
+     17,
+     18,
+     1,
+     1.451,
+     1.502
+    ],
+    [
+     21,
+     22,
+     1,
+     2.135,
+     2.186
+    ],
+    [
+     22,
+     24,
+     1,
+     2.186,
+     2.236
+    ],
+    [
+     24,
+     27,
+     1,
+     2.236,
+     2.369
+    ]
+   ],
+   "events": [
+    {
+     "object_id": 3,
+     "class": "bottle",
+     "type": "acquisition",
+     "from": null,
+     "to": 1,
+     "t": 0.0,
+     "confirmed": 0.05,
+     "start_state": true
+    },
+    {
+     "object_id": 4,
+     "class": "bottle",
+     "type": "acquisition",
+     "from": null,
+     "to": 1,
+     "t": 0.0,
+     "confirmed": 0.05,
+     "start_state": true
+    },
+    {
+     "object_id": 5,
+     "class": "bottle",
+     "type": "acquisition",
+     "from": null,
+     "to": 1,
+     "t": 0.0,
+     "confirmed": 0.05,
+     "start_state": true
+    },
+    {
+     "object_id": 6,
+     "class": "bottle",
+     "type": "acquisition",
+     "from": null,
+     "to": 1,
+     "t": 0.0,
+     "confirmed": 0.05,
+     "start_state": true
+    },
+    {
+     "object_id": 7,
+     "class": "bottle",
+     "type": "acquisition",
+     "from": null,
+     "to": 2,
+     "t": 0.067,
+     "confirmed": 0.117,
+     "start_state": true
+    },
+    {
+     "object_id": 8,
+     "class": "bottle",
+     "type": "acquisition",
+     "from": null,
+     "to": 2,
+     "t": 0.267,
+     "confirmed": 0.317,
+     "start_state": true
+    },
+    {
+     "object_id": 8,
+     "class": "bottle",
+     "type": "transfer",
+     "from": 2,
+     "to": 1,
+     "t": 0.501,
+     "confirmed": 0.551,
+     "start_state": false
+    },
+    {
+     "object_id": 11,
+     "class": "bottle",
+     "type": "acquisition",
+     "from": null,
+     "to": 2,
+     "t": 0.684,
+     "confirmed": 0.734,
+     "start_state": true
+    },
+    {
+     "object_id": 13,
+     "class": "bottle",
+     "type": "acquisition",
+     "from": null,
+     "to": 2,
+     "t": 1.034,
+     "confirmed": 1.084,
+     "start_state": false
+    },
+    {
+     "object_id": 15,
+     "class": "bottle",
+     "type": "acquisition",
+     "from": null,
+     "to": 2,
+     "t": 1.201,
+     "confirmed": 1.251,
+     "start_state": false
+    },
+    {
+     "object_id": 16,
+     "class": "bottle",
+     "type": "acquisition",
+     "from": null,
+     "to": 1,
+     "t": 1.435,
+     "confirmed": 1.485,
+     "start_state": false
+    },
+    {
+     "object_id": 17,
+     "class": "bottle",
+     "type": "acquisition",
+     "from": null,
+     "to": 1,
+     "t": 1.451,
+     "confirmed": 1.502,
+     "start_state": false
+    },
+    {
+     "object_id": 18,
+     "class": "bottle",
+     "type": "acquisition",
+     "from": null,
+     "to": 1,
+     "t": 1.502,
+     "confirmed": 1.552,
+     "start_state": false
+    },
+    {
+     "object_id": 15,
+     "class": "bottle",
+     "type": "transfer",
+     "from": 2,
+     "to": 1,
+     "t": 1.552,
+     "confirmed": 1.602,
+     "start_state": false
+    },
+    {
+     "object_id": 21,
+     "class": "bottle",
+     "type": "acquisition",
+     "from": null,
+     "to": 1,
+     "t": 2.135,
+     "confirmed": 2.186,
+     "start_state": false
+    },
+    {
+     "object_id": 22,
+     "class": "bottle",
+     "type": "acquisition",
+     "from": null,
+     "to": 1,
+     "t": 2.186,
+     "confirmed": 2.236,
+     "start_state": false
+    },
+    {
+     "object_id": 24,
+     "class": "bottle",
+     "type": "acquisition",
+     "from": null,
+     "to": 1,
+     "t": 2.236,
+     "confirmed": 2.286,
+     "start_state": false
+    },
+    {
+     "object_id": 27,
+     "class": "bottle",
+     "type": "acquisition",
+     "from": null,
+     "to": 1,
+     "t": 2.369,
+     "confirmed": 2.419,
+     "start_state": false
+    },
+    {
+     "object_id": 29,
+     "class": "bottle",
+     "type": "acquisition",
+     "from": null,
+     "to": 1,
+     "t": 3.42,
+     "confirmed": 3.47,
+     "start_state": false
+    },
+    {
+     "object_id": 31,
+     "class": "bottle",
+     "type": "acquisition",
+     "from": null,
+     "to": 1,
+     "t": 3.921,
+     "confirmed": 3.971,
+     "start_state": false
+    }
+   ],
+   "saved_frames": [
+    "d51c6443643f491a856d5cba5a4a9f47__mid_2.22s.jpg",
+    "d51c6443643f491a856d5cba5a4a9f47__transfer_obj8_before_0.20s.jpg",
+    "d51c6443643f491a856d5cba5a4a9f47__transfer_obj8_after_0.75s.jpg",
+    "d51c6443643f491a856d5cba5a4a9f47__transfer_obj15_before_1.25s.jpg",
+    "d51c6443643f491a856d5cba5a4a9f47__transfer_obj15_after_1.80s.jpg"
+   ]
+  },
+  {
+   "session_folder": "90444c9945914ad68c00a09b2e874644",
+   "video": "IMG_2886.mp4",
+   "model": "yolo11m.pt",
+   "confidence": 0.15,
+   "target_classes": [
+    0,
+    39
+   ],
+   "frames": 119,
+   "duration_s": 3.95,
+   "processing_s": 76.18,
+   "fps": 1.56,
+   "person_tracks": 2,
+   "object_tracks": 1,
+   "object_classes": "bottle",
+   "object_frame_coverage_pct": 70.59,
+   "acquisitions": 1,
+   "transfers": 1,
+   "releases": 0,
+   "meta_acq_transfers_releases": [
+    1,
+    1,
+    0
+   ],
+   "start_state_acquisitions": 0,
+   "non_start_acquisitions": 1,
+   "persons_in_events": [
+    1,
+    2
+   ],
+   "trajectory_observations": 84,
+   "possession_pct": {
+    "held": 86.9,
+    "unheld": 0.0,
+    "ambiguous": 0.0,
+    "unknown": 13.1
+   },
+   "short_tracks_lt_0.3s": 0,
+   "track_classes": {
+    "bottle": 1
+   },
+   "class_flip_track_ids": [],
+   "tracks_with_a_holder": 1,
+   "longest_tracks_s": [
+    [
+     "3",
+     2.823
+    ]
+   ],
+   "duplicate_acquisition_suspects": [],
+   "events": [
+    {
+     "object_id": 3,
+     "class": "bottle",
+     "type": "acquisition",
+     "from": null,
+     "to": 1,
+     "t": 0.764,
+     "confirmed": 0.83,
+     "start_state": false
+    },
+    {
+     "object_id": 3,
+     "class": "bottle",
+     "type": "transfer",
+     "from": 1,
+     "to": 2,
+     "t": 2.291,
+     "confirmed": 2.358,
+     "start_state": false
+    }
+   ],
+   "saved_frames": [
+    "90444c9945914ad68c00a09b2e874644__mid_1.96s.jpg",
+    "90444c9945914ad68c00a09b2e874644__transfer_obj3_before_1.99s.jpg",
+    "90444c9945914ad68c00a09b2e874644__transfer_obj3_after_2.56s.jpg"
+   ]
+  },
+  {
+   "session_folder": "e208a6e32b8a426a9b63264a66ea3fec",
+   "video": "IMG_2888.mp4",
+   "model": "yolo11s.pt",
+   "confidence": 0.25,
+   "target_classes": [
+    0,
+    39
+   ],
+   "frames": 99,
+   "duration_s": 3.29,
+   "processing_s": 25.1,
+   "fps": 3.94,
+   "person_tracks": 2,
+   "object_tracks": 4,
+   "object_classes": "bottle",
+   "object_frame_coverage_pct": 100.0,
+   "acquisitions": 4,
+   "transfers": 1,
+   "releases": 0,
+   "meta_acq_transfers_releases": [
+    4,
+    1,
+    0
+   ],
+   "start_state_acquisitions": 2,
+   "non_start_acquisitions": 2,
+   "persons_in_events": [
+    1,
+    2
+   ],
+   "trajectory_observations": 134,
+   "possession_pct": {
+    "held": 84.3,
+    "unheld": 0.0,
+    "ambiguous": 15.7,
+    "unknown": 0.0
+   },
+   "short_tracks_lt_0.3s": 1,
+   "track_classes": {
+    "bottle": 4
+   },
+   "class_flip_track_ids": [],
+   "tracks_with_a_holder": 4,
+   "longest_tracks_s": [
+    [
+     "3",
+     3.256
+    ],
+    [
+     "6",
+     0.797
+    ],
+    [
+     "4",
+     0.631
+    ],
+    [
+     "7",
+     0.1
+    ]
+   ],
+   "duplicate_acquisition_suspects": [
+    [
+     3,
+     4,
+     1,
+     0.0,
+     0.0
+    ]
+   ],
+   "events": [
+    {
+     "object_id": 3,
+     "class": "bottle",
+     "type": "acquisition",
+     "from": null,
+     "to": 1,
+     "t": 0.0,
+     "confirmed": 0.066,
+     "start_state": true
+    },
+    {
+     "object_id": 4,
+     "class": "bottle",
+     "type": "acquisition",
+     "from": null,
+     "to": 1,
+     "t": 0.0,
+     "confirmed": 0.066,
+     "start_state": true
+    },
+    {
+     "object_id": 6,
+     "class": "bottle",
+     "type": "acquisition",
+     "from": null,
+     "to": 1,
+     "t": 1.296,
+     "confirmed": 1.362,
+     "start_state": false
+    },
+    {
+     "object_id": 7,
+     "class": "bottle",
+     "type": "acquisition",
+     "from": null,
+     "to": 1,
+     "t": 2.359,
+     "confirmed": 2.425,
+     "start_state": false
+    },
+    {
+     "object_id": 3,
+     "class": "bottle",
+     "type": "transfer",
+     "from": 1,
+     "to": 2,
+     "t": 2.625,
+     "confirmed": 2.691,
+     "start_state": false
+    }
+   ],
+   "saved_frames": [
+    "e208a6e32b8a426a9b63264a66ea3fec__mid_1.63s.jpg",
+    "e208a6e32b8a426a9b63264a66ea3fec__transfer_obj3_before_2.33s.jpg",
+    "e208a6e32b8a426a9b63264a66ea3fec__transfer_obj3_after_2.89s.jpg"
+   ]
+  },
+  {
+   "session_folder": "2edca4c60b8f46f499f18e49f32705b7",
+   "video": "IMG_2889.mp4",
+   "model": "yolo11n.pt",
+   "confidence": 0.2,
+   "target_classes": [
+    0,
+    39
+   ],
+   "frames": 151,
+   "duration_s": 5.02,
+   "processing_s": 21.69,
+   "fps": 6.96,
+   "person_tracks": 2,
+   "object_tracks": 3,
+   "object_classes": "bottle",
+   "object_frame_coverage_pct": 73.51,
+   "acquisitions": 3,
+   "transfers": 1,
+   "releases": 0,
+   "meta_acq_transfers_releases": [
+    3,
+    1,
+    0
+   ],
+   "start_state_acquisitions": 1,
+   "non_start_acquisitions": 2,
+   "persons_in_events": [
+    2,
+    3
+   ],
+   "trajectory_observations": 132,
+   "possession_pct": {
+    "held": 92.4,
+    "unheld": 0.0,
+    "ambiguous": 7.6,
+    "unknown": 0.0
+   },
+   "short_tracks_lt_0.3s": 0,
+   "track_classes": {
+    "bottle": 3
+   },
+   "class_flip_track_ids": [],
+   "tracks_with_a_holder": 3,
+   "longest_tracks_s": [
+    [
+     "1",
+     3.089
+    ],
+    [
+     "7",
+     1.295
+    ],
+    [
+     "4",
+     0.664
+    ]
+   ],
+   "duplicate_acquisition_suspects": [],
+   "events": [
+    {
+     "object_id": 1,
+     "class": "bottle",
+     "type": "acquisition",
+     "from": null,
+     "to": 3,
+     "t": 0.0,
+     "confirmed": 0.066,
+     "start_state": true
+    },
+    {
+     "object_id": 4,
+     "class": "bottle",
+     "type": "acquisition",
+     "from": null,
+     "to": 2,
+     "t": 2.159,
+     "confirmed": 2.225,
+     "start_state": false
+    },
+    {
+     "object_id": 1,
+     "class": "bottle",
+     "type": "transfer",
+     "from": 3,
+     "to": 2,
+     "t": 2.491,
+     "confirmed": 2.557,
+     "start_state": false
+    },
+    {
+     "object_id": 7,
+     "class": "bottle",
+     "type": "acquisition",
+     "from": null,
+     "to": 2,
+     "t": 3.255,
+     "confirmed": 3.321,
+     "start_state": false
+    }
+   ],
+   "saved_frames": [
+    "2edca4c60b8f46f499f18e49f32705b7__mid_2.49s.jpg",
+    "2edca4c60b8f46f499f18e49f32705b7__transfer_obj1_before_2.19s.jpg",
+    "2edca4c60b8f46f499f18e49f32705b7__transfer_obj1_after_2.76s.jpg"
+   ]
+  }
+ ]
+}
