@@ -6,3 +6,4 @@ streamlit
 plotly
 networkx
 imageio-ffmpeg
+lap
